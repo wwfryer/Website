@@ -149,9 +149,12 @@ Although the value is still positive, it is much closer to 0. This means that th
 
 # Shiny App
 
-|    Interested in trying the model on your own? Enter your estimates for the following values to get back the probability of safety! This app is not quite ready to give the Change in Run Expectancy yet, but feel free to do the calculation on your own based on the formula in Appendix B. 
+There used to be an R Shiny App Associated with this project, but it has been archived. If you would like to see it, please reach out to me through my Contact Page.
 
-<center>
-  <iframe id="shinyapp" src="https://b4billy.shinyapps.io/Stay-or-Go-Shiny/" style="border: none; width: 100%; height: 800px" frameborder="0">
-  </iframe>
-</center>
+<!-- |    Interested in trying the model on your own? Enter your estimates for the following values to get back the probability of safety! This app is not quite ready to give the Change in Run Expectancy yet, but feel free to do the calculation on your own based on the formula in Appendix B.  -->
+
+
+<!-- <center> -->
+<!--   <iframe id="shinyapp" src="https://b4billy.shinyapps.io/Stay-or-Go-Shiny/" style="border: none; width: 100%; height: 800px" frameborder="0"> -->
+<!--   </iframe> -->
+<!-- </center> -->
