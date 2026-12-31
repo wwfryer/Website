@@ -1,6 +1,6 @@
 ---
-title: Women's Basketball
-description: "Here are some articles/data visualizations I have made pertaining to WBB"
+title: Billy Fryer
+description: "Welcome to my Website!"
 author: "Billy Fryer"
 show_post_thumbnail: true
 show_author_byline: true
