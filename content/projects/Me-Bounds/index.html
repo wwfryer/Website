@@ -1,0 +1,1633 @@
+---
+title: "An Analysis in Mebounds"
+date: "2025-07-21"
+author: "Billy Fryer"
+categories: ["WNBA"]
+tags: ["WNBA", "Women's Basketball", "Angel Reese", "Rebounds"]
+---
+
+
+
+<!-- Analysis Code -->
+<!-- Graphics and Paper -->
+<p><em>This Article was originally posted on 7-16-2025 but has a slight miscalculating in mebounds. All numbers and relevant commentary have been adjusted.</em></p>
+<p>In her season and a half in the WNBA, Angel Reese has proven that she is one of the best rebounders in all of basketball. In her own words, <a href="https://www.tiktok.com/@angelreese10/video/7515834644336774446">“anything that comes off that board is mine”</a>, and that has primarily been true. During the 2024 season, she set the WNBA record for rebounds per game for a single season with 13.1 a game. She also led the league in Rebound % (the number of rebounds she recorded divided by the number of rebounds available when she was on the court). As of the 2025 All-Star Break, she’s kept up that pace averaging 12.6 rebounds a game (which would rank 2nd all-time to her 2024 season) with a Rebound % of 22.6%.</p>
+<p>The strongest part of her game is her Offensive Rebounding. Angel Reese averaged 5.1 OREB/Game in the 2024 season which is tied with Yolanda Griffith’s 2001 Season for best all time. However, Reese’s season came under much more scrutiny than Griffith’s ever did due to her poor FG%, specifically close to the basket. In 2024, Reese went 147 for 357 (41.1%) on the season within 10 feet of the basket. It seemed to most fans that a majority of her offensive rebounds were off her own misses. This led to Ben Hendricks coining the term “mebound” on Jeff Teague’s Podcast <em>Club 520</em>, a term Reese has since trademarked for merchandise <a href="https://www.nytimes.com/athletic/6430776/2025/06/16/angel-reese-trademark-mebounds-online-criticism/">according to the Athletic</a>. To define the term, a mebound occurs when a player takes a shot and misses (including shots that are blocked) and then proceeds to get their own offensive rebound. Although Angel Reese is the most famous mebounder, I wanted to study where she compares historically to other mebounders as well as how they may or may not artificially inflate her other statistics.</p>
+<p><em>Note: Unfortunately, the WNBA API did not have data prior to the 2002 season, which leaves us wondering if Griffith’s 2001 season was obtained by poor teammate shooting or by her own misses. All references in this article to “all-time” records should be interpreted as “since 2002”. That being said, due to the increasing number of games per season the WNBA has had since its inception, it’s fair to conclude that all “totals” statistics are likely to be true “all-time” records.</em></p>
+<div id="mebounds-throughout-wnba-history" class="section level1">
+<h1>Mebounds throughout WNBA History</h1>
+<p><img src="{{< blogdown/postref >}}index_files/figure-html/mebounds-per-year-1.png" width="672" /></p>
+<p>As the graph above shows, the WNBA is on pace to shatter the league record of mebounds in a season. This of course makes perfect sense give the expansion of Golden State and the longest season to date with each team playing 44 games. The total amount of mebounds per year in the league is typically between 1500 and 2000; the 2025 season is projecting to have well over 2000. The notable outlier of course is the 2020 season in the Wubble where teams only played 22 games each and an abbreviated playoff.</p>
+</div>
+<div id="most-notorious-mebounders-since-2002" class="section level1">
+<h1>Most Notorious Mebounders since 2002</h1>
+<div id="xelihingnt" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#xelihingnt table {
+  font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#xelihingnt thead, #xelihingnt tbody, #xelihingnt tfoot, #xelihingnt tr, #xelihingnt td, #xelihingnt th {
+  border-style: none;
+}
+
+#xelihingnt p {
+  margin: 0;
+  padding: 0;
+}
+
+#xelihingnt .gt_table {
+  display: table;
+  border-collapse: collapse;
+  line-height: normal;
+  margin-left: auto;
+  margin-right: auto;
+  color: #4C4C4D;
+  font-size: 16px;
+  font-weight: normal;
+  font-style: normal;
+  background-color: #EFE3C6;
+  width: auto;
+  border-top-style: solid;
+  border-top-width: 2px;
+  border-top-color: #F57B20;
+  border-right-style: none;
+  border-right-width: 2px;
+  border-right-color: #D3D3D3;
+  border-bottom-style: solid;
+  border-bottom-width: 2px;
+  border-bottom-color: #F57B20;
+  border-left-style: none;
+  border-left-width: 2px;
+  border-left-color: #D3D3D3;
+}
+
+#xelihingnt .gt_caption {
+  padding-top: 4px;
+  padding-bottom: 4px;
+}
+
+#xelihingnt .gt_title {
+  color: #4C4C4D;
+  font-size: 125%;
+  font-weight: bold;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  padding-left: 5px;
+  padding-right: 5px;
+  border-bottom-color: #EFE3C6;
+  border-bottom-width: 0;
+}
+
+#xelihingnt .gt_subtitle {
+  color: #4C4C4D;
+  font-size: 12px;
+  font-weight: initial;
+  padding-top: 3px;
+  padding-bottom: 5px;
+  padding-left: 5px;
+  padding-right: 5px;
+  border-top-color: #EFE3C6;
+  border-top-width: 0;
+}
+
+#xelihingnt .gt_heading {
+  background-color: #EFE3C6;
+  text-align: center;
+  border-bottom-color: #EFE3C6;
+  border-left-style: none;
+  border-left-width: 1px;
+  border-left-color: #D3D3D3;
+  border-right-style: none;
+  border-right-width: 1px;
+  border-right-color: #D3D3D3;
+}
+
+#xelihingnt .gt_bottom_border {
+  border-bottom-style: solid;
+  border-bottom-width: 2px;
+  border-bottom-color: #D3D3D3;
+}
+
+#xelihingnt .gt_col_headings {
+  border-top-style: solid;
+  border-top-width: 3px;
+  border-top-color: #4C4C4D;
+  border-bottom-style: solid;
+  border-bottom-width: 3px;
+  border-bottom-color: #4C4C4D;
+  border-left-style: none;
+  border-left-width: 1px;
+  border-left-color: #D3D3D3;
+  border-right-style: none;
+  border-right-width: 1px;
+  border-right-color: #D3D3D3;
+}
+
+#xelihingnt .gt_col_heading {
+  color: #4C4C4D;
+  background-color: #EFE3C6;
+  font-size: 100%;
+  font-weight: normal;
+  text-transform: inherit;
+  border-left-style: none;
+  border-left-width: 1px;
+  border-left-color: #D3D3D3;
+  border-right-style: none;
+  border-right-width: 1px;
+  border-right-color: #D3D3D3;
+  vertical-align: bottom;
+  padding-top: 5px;
+  padding-bottom: 6px;
+  padding-left: 5px;
+  padding-right: 5px;
+  overflow-x: hidden;
+}
+
+#xelihingnt .gt_column_spanner_outer {
+  color: #4C4C4D;
+  background-color: #EFE3C6;
+  font-size: 100%;
+  font-weight: normal;
+  text-transform: inherit;
+  padding-top: 0;
+  padding-bottom: 0;
+  padding-left: 4px;
+  padding-right: 4px;
+}
+
+#xelihingnt .gt_column_spanner_outer:first-child {
+  padding-left: 0;
+}
+
+#xelihingnt .gt_column_spanner_outer:last-child {
+  padding-right: 0;
+}
+
+#xelihingnt .gt_column_spanner {
+  border-bottom-style: solid;
+  border-bottom-width: 3px;
+  border-bottom-color: #4C4C4D;
+  vertical-align: bottom;
+  padding-top: 5px;
+  padding-bottom: 5px;
+  overflow-x: hidden;
+  display: inline-block;
+  width: 100%;
+}
+
+#xelihingnt .gt_spanner_row {
+  border-bottom-style: hidden;
+}
+
+#xelihingnt .gt_group_heading {
+  padding-top: 8px;
+  padding-bottom: 8px;
+  padding-left: 5px;
+  padding-right: 5px;
+  color: #4C4C4D;
+  background-color: #EFE3C6;
+  font-size: 100%;
+  font-weight: initial;
+  text-transform: inherit;
+  border-top-style: solid;
+  border-top-width: 2px;
+  border-top-color: #D3D3D3;
+  border-bottom-style: solid;
+  border-bottom-width: 2px;
+  border-bottom-color: #D3D3D3;
+  border-left-style: none;
+  border-left-width: 1px;
+  border-left-color: #D3D3D3;
+  border-right-style: none;
+  border-right-width: 1px;
+  border-right-color: #D3D3D3;
+  vertical-align: middle;
+  text-align: left;
+}
+
+#xelihingnt .gt_empty_group_heading {
+  padding: 0.5px;
+  color: #4C4C4D;
+  background-color: #EFE3C6;
+  font-size: 100%;
+  font-weight: initial;
+  border-top-style: solid;
+  border-top-width: 2px;
+  border-top-color: #D3D3D3;
+  border-bottom-style: solid;
+  border-bottom-width: 2px;
+  border-bottom-color: #D3D3D3;
+  vertical-align: middle;
+}
+
+#xelihingnt .gt_from_md > :first-child {
+  margin-top: 0;
+}
+
+#xelihingnt .gt_from_md > :last-child {
+  margin-bottom: 0;
+}
+
+#xelihingnt .gt_row {
+  padding-top: 8px;
+  padding-bottom: 8px;
+  padding-left: 5px;
+  padding-right: 5px;
+  margin: 10px;
+  border-top-style: solid;
+  border-top-width: 1px;
+  border-top-color: #4C4C4D;
+  border-left-style: none;
+  border-left-width: 1px;
+  border-left-color: #D3D3D3;
+  border-right-style: none;
+  border-right-width: 1px;
+  border-right-color: #D3D3D3;
+  vertical-align: middle;
+  overflow-x: hidden;
+}
+
+#xelihingnt .gt_stub {
+  color: #4C4C4D;
+  background-color: #EFE3C6;
+  font-size: 100%;
+  font-weight: initial;
+  text-transform: inherit;
+  border-right-style: solid;
+  border-right-width: 2px;
+  border-right-color: #D3D3D3;
+  padding-left: 5px;
+  padding-right: 5px;
+}
+
+#xelihingnt .gt_stub_row_group {
+  color: #4C4C4D;
+  background-color: #EFE3C6;
+  font-size: 100%;
+  font-weight: initial;
+  text-transform: inherit;
+  border-right-style: solid;
+  border-right-width: 2px;
+  border-right-color: #D3D3D3;
+  padding-left: 5px;
+  padding-right: 5px;
+  vertical-align: top;
+}
+
+#xelihingnt .gt_row_group_first td {
+  border-top-width: 2px;
+}
+
+#xelihingnt .gt_row_group_first th {
+  border-top-width: 2px;
+}
+
+#xelihingnt .gt_summary_row {
+  color: #4C4C4D;
+  background-color: #EFE3C6;
+  text-transform: inherit;
+  padding-top: 8px;
+  padding-bottom: 8px;
+  padding-left: 5px;
+  padding-right: 5px;
+}
+
+#xelihingnt .gt_first_summary_row {
+  border-top-style: solid;
+  border-top-color: #D3D3D3;
+}
+
+#xelihingnt .gt_first_summary_row.thick {
+  border-top-width: 2px;
+}
+
+#xelihingnt .gt_last_summary_row {
+  padding-top: 8px;
+  padding-bottom: 8px;
+  padding-left: 5px;
+  padding-right: 5px;
+  border-bottom-style: solid;
+  border-bottom-width: 2px;
+  border-bottom-color: #D3D3D3;
+}
+
+#xelihingnt .gt_grand_summary_row {
+  color: #4C4C4D;
+  background-color: #EFE3C6;
+  text-transform: inherit;
+  padding-top: 8px;
+  padding-bottom: 8px;
+  padding-left: 5px;
+  padding-right: 5px;
+}
+
+#xelihingnt .gt_first_grand_summary_row {
+  padding-top: 8px;
+  padding-bottom: 8px;
+  padding-left: 5px;
+  padding-right: 5px;
+  border-top-style: double;
+  border-top-width: 6px;
+  border-top-color: #D3D3D3;
+}
+
+#xelihingnt .gt_last_grand_summary_row_top {
+  padding-top: 8px;
+  padding-bottom: 8px;
+  padding-left: 5px;
+  padding-right: 5px;
+  border-bottom-style: double;
+  border-bottom-width: 6px;
+  border-bottom-color: #D3D3D3;
+}
+
+#xelihingnt .gt_striped {
+  background-color: rgba(128, 128, 128, 0.05);
+}
+
+#xelihingnt .gt_table_body {
+  border-top-style: solid;
+  border-top-width: 2px;
+  border-top-color: #050707;
+  border-bottom-style: solid;
+  border-bottom-width: 2px;
+  border-bottom-color: #050707;
+}
+
+#xelihingnt .gt_footnotes {
+  color: #4C4C4D;
+  background-color: #EFE3C6;
+  border-bottom-style: none;
+  border-bottom-width: 2px;
+  border-bottom-color: #D3D3D3;
+  border-left-style: none;
+  border-left-width: 2px;
+  border-left-color: #D3D3D3;
+  border-right-style: none;
+  border-right-width: 2px;
+  border-right-color: #D3D3D3;
+}
+
+#xelihingnt .gt_footnote {
+  margin: 0px;
+  font-size: 90%;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  padding-left: 5px;
+  padding-right: 5px;
+}
+
+#xelihingnt .gt_sourcenotes {
+  color: #4C4C4D;
+  background-color: #EFE3C6;
+  border-bottom-style: none;
+  border-bottom-width: 2px;
+  border-bottom-color: #D3D3D3;
+  border-left-style: none;
+  border-left-width: 2px;
+  border-left-color: #D3D3D3;
+  border-right-style: none;
+  border-right-width: 2px;
+  border-right-color: #D3D3D3;
+}
+
+#xelihingnt .gt_sourcenote {
+  font-size: 90%;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  padding-left: 5px;
+  padding-right: 5px;
+}
+
+#xelihingnt .gt_left {
+  text-align: left;
+}
+
+#xelihingnt .gt_center {
+  text-align: center;
+}
+
+#xelihingnt .gt_right {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+#xelihingnt .gt_font_normal {
+  font-weight: normal;
+}
+
+#xelihingnt .gt_font_bold {
+  font-weight: bold;
+}
+
+#xelihingnt .gt_font_italic {
+  font-style: italic;
+}
+
+#xelihingnt .gt_super {
+  font-size: 65%;
+}
+
+#xelihingnt .gt_footnote_marks {
+  font-size: 75%;
+  vertical-align: 0.4em;
+  position: initial;
+}
+
+#xelihingnt .gt_asterisk {
+  font-size: 100%;
+  vertical-align: 0;
+}
+
+#xelihingnt .gt_indent_1 {
+  text-indent: 5px;
+}
+
+#xelihingnt .gt_indent_2 {
+  text-indent: 10px;
+}
+
+#xelihingnt .gt_indent_3 {
+  text-indent: 15px;
+}
+
+#xelihingnt .gt_indent_4 {
+  text-indent: 20px;
+}
+
+#xelihingnt .gt_indent_5 {
+  text-indent: 25px;
+}
+
+#xelihingnt .katex-display {
+  display: inline-flex !important;
+  margin-bottom: 0.75em !important;
+}
+
+#xelihingnt div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+  height: 0px !important;
+}
+</style>
+<table class="gt_table" data-quarto-disable-processing="false" data-quarto-bootstrap="false">
+  <thead>
+    <tr class="gt_heading">
+      <td colspan="5" class="gt_heading gt_title gt_font_normal" style><span class='gt_from_md'><strong>Top 10 Players by % MEREB</strong></span></td>
+    </tr>
+    <tr class="gt_heading">
+      <td colspan="5" class="gt_heading gt_subtitle gt_font_normal gt_bottom_border" style><span class='gt_from_md'><strong>% MEREB = MEREB / REB ~ Minimum 20 MEREB</strong></span></td>
+    </tr>
+    <tr class="gt_col_headings">
+      <th class="gt_col_heading gt_columns_bottom_border gt_center" rowspan="1" colspan="1" scope="col" id="year">Year</th>
+      <th class="gt_col_heading gt_columns_bottom_border gt_center" rowspan="1" colspan="1" scope="col" id="player">Player</th>
+      <th class="gt_col_heading gt_columns_bottom_border gt_center" rowspan="1" colspan="1" scope="col" id="reb">REB</th>
+      <th class="gt_col_heading gt_columns_bottom_border gt_center" rowspan="1" colspan="1" scope="col" id="mereb">MEREB</th>
+      <th class="gt_col_heading gt_columns_bottom_border gt_center" rowspan="1" colspan="1" scope="col" id="percent_mereb">% MEREB</th>
+    </tr>
+  </thead>
+  <tbody class="gt_table_body">
+    <tr><td headers="year" class="gt_row gt_center">2023</td>
+<td headers="player" class="gt_row gt_center">Maddy Siegrist</td>
+<td headers="reb" class="gt_row gt_center">65</td>
+<td headers="mereb" class="gt_row gt_center">26</td>
+<td headers="percent_mereb" class="gt_row gt_center">40.0%</td></tr>
+    <tr><td headers="year" class="gt_row gt_center">2025</td>
+<td headers="player" class="gt_row gt_center">Maddy Siegrist</td>
+<td headers="reb" class="gt_row gt_center">57</td>
+<td headers="mereb" class="gt_row gt_center">20</td>
+<td headers="percent_mereb" class="gt_row gt_center">35.1%</td></tr>
+    <tr><td headers="year" class="gt_row gt_center">2002</td>
+<td headers="player" class="gt_row gt_center">Jessie Hicks</td>
+<td headers="reb" class="gt_row gt_center">100</td>
+<td headers="mereb" class="gt_row gt_center">33</td>
+<td headers="percent_mereb" class="gt_row gt_center">33.0%</td></tr>
+    <tr><td headers="year" class="gt_row gt_center">2007</td>
+<td headers="player" class="gt_row gt_center">Latasha Byears</td>
+<td headers="reb" class="gt_row gt_center">76</td>
+<td headers="mereb" class="gt_row gt_center">25</td>
+<td headers="percent_mereb" class="gt_row gt_center">32.9%</td></tr>
+    <tr><td headers="year" class="gt_row gt_center">2008</td>
+<td headers="player" class="gt_row gt_center">Vanessa Hayden</td>
+<td headers="reb" class="gt_row gt_center">105</td>
+<td headers="mereb" class="gt_row gt_center">33</td>
+<td headers="percent_mereb" class="gt_row gt_center">31.4%</td></tr>
+    <tr><td headers="year" class="gt_row gt_center">2012</td>
+<td headers="player" class="gt_row gt_center">Lynetta Kizer</td>
+<td headers="reb" class="gt_row gt_center">64</td>
+<td headers="mereb" class="gt_row gt_center">20</td>
+<td headers="percent_mereb" class="gt_row gt_center">31.2%</td></tr>
+    <tr><td headers="year" class="gt_row gt_center">2009</td>
+<td headers="player" class="gt_row gt_center">Rashanda Mccants</td>
+<td headers="reb" class="gt_row gt_center">68</td>
+<td headers="mereb" class="gt_row gt_center">21</td>
+<td headers="percent_mereb" class="gt_row gt_center">30.9%</td></tr>
+    <tr><td headers="year" class="gt_row gt_center">2012</td>
+<td headers="player" class="gt_row gt_center">Angel Mccoughtry</td>
+<td headers="reb" class="gt_row gt_center">136</td>
+<td headers="mereb" class="gt_row gt_center">41</td>
+<td headers="percent_mereb" class="gt_row gt_center">30.1%</td></tr>
+    <tr><td headers="year" class="gt_row gt_center">2006</td>
+<td headers="player" class="gt_row gt_center">Demya Walker</td>
+<td headers="reb" class="gt_row gt_center">129</td>
+<td headers="mereb" class="gt_row gt_center">38</td>
+<td headers="percent_mereb" class="gt_row gt_center">29.5%</td></tr>
+    <tr><td headers="year" class="gt_row gt_center">2002</td>
+<td headers="player" class="gt_row gt_center">Adrienne Goodson</td>
+<td headers="reb" class="gt_row gt_center">197</td>
+<td headers="mereb" class="gt_row gt_center">58</td>
+<td headers="percent_mereb" class="gt_row gt_center">29.4%</td></tr>
+  </tbody>
+  
+  <tfoot class="gt_footnotes">
+    <tr>
+      <td class="gt_footnote" colspan="5"> Data from 2002 to All Star Break 2025</td>
+    </tr>
+    <tr>
+      <td class="gt_footnote" colspan="5"> Data From WNBA API via wehoop ~ Data Viz by Billy Fryer</td>
+    </tr>
+  </tfoot>
+</table>
+</div>
+<p>Similar to <a href="https://riseofthevalkyries.substack.com/p/is-angel-reese-really-the-queen-of">Josiah Cohen’s article</a>, I also decided to look at the proportion of a player’s rebounds that were mebounds (MEREB) rather than a true MEREB% which would be the percentage of Player X’s misses acquired by them self as opposed to the percentage of Player Y’s misses acquired by them self. I did so to make sure I’m not excluding players that may be poor rebounders overall, yet still good at getting their own misses. After setting a minimum qualifier of 20 MEREB on the season, we find that of Angel Reese doesn’t even appear on the list. Although she has achieved notoriety for her mebounds, she’s a strong rebounder overall. On the flip side, Dallas Wings’ post player Maddy Siegrist has had 2 of the highest % MEREB seasons in WNBA history.</p>
+</div>
+<div id="how-angel-reeses-performance-has-been-boosted-by-mebounds" class="section level1">
+<h1>How Angel Reese’s Performance has been Boosted by Mebounds</h1>
+<div id="womiqosubo" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#womiqosubo table {
+  font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#womiqosubo thead, #womiqosubo tbody, #womiqosubo tfoot, #womiqosubo tr, #womiqosubo td, #womiqosubo th {
+  border-style: none;
+}
+
+#womiqosubo p {
+  margin: 0;
+  padding: 0;
+}
+
+#womiqosubo .gt_table {
+  display: table;
+  border-collapse: collapse;
+  line-height: normal;
+  margin-left: auto;
+  margin-right: auto;
+  color: #4C4C4D;
+  font-size: 16px;
+  font-weight: normal;
+  font-style: normal;
+  background-color: #EFE3C6;
+  width: auto;
+  border-top-style: solid;
+  border-top-width: 2px;
+  border-top-color: #F57B20;
+  border-right-style: none;
+  border-right-width: 2px;
+  border-right-color: #D3D3D3;
+  border-bottom-style: solid;
+  border-bottom-width: 2px;
+  border-bottom-color: #F57B20;
+  border-left-style: none;
+  border-left-width: 2px;
+  border-left-color: #D3D3D3;
+}
+
+#womiqosubo .gt_caption {
+  padding-top: 4px;
+  padding-bottom: 4px;
+}
+
+#womiqosubo .gt_title {
+  color: #4C4C4D;
+  font-size: 125%;
+  font-weight: bold;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  padding-left: 5px;
+  padding-right: 5px;
+  border-bottom-color: #EFE3C6;
+  border-bottom-width: 0;
+}
+
+#womiqosubo .gt_subtitle {
+  color: #4C4C4D;
+  font-size: 12px;
+  font-weight: initial;
+  padding-top: 3px;
+  padding-bottom: 5px;
+  padding-left: 5px;
+  padding-right: 5px;
+  border-top-color: #EFE3C6;
+  border-top-width: 0;
+}
+
+#womiqosubo .gt_heading {
+  background-color: #EFE3C6;
+  text-align: center;
+  border-bottom-color: #EFE3C6;
+  border-left-style: none;
+  border-left-width: 1px;
+  border-left-color: #D3D3D3;
+  border-right-style: none;
+  border-right-width: 1px;
+  border-right-color: #D3D3D3;
+}
+
+#womiqosubo .gt_bottom_border {
+  border-bottom-style: solid;
+  border-bottom-width: 2px;
+  border-bottom-color: #D3D3D3;
+}
+
+#womiqosubo .gt_col_headings {
+  border-top-style: solid;
+  border-top-width: 3px;
+  border-top-color: #4C4C4D;
+  border-bottom-style: solid;
+  border-bottom-width: 3px;
+  border-bottom-color: #4C4C4D;
+  border-left-style: none;
+  border-left-width: 1px;
+  border-left-color: #D3D3D3;
+  border-right-style: none;
+  border-right-width: 1px;
+  border-right-color: #D3D3D3;
+}
+
+#womiqosubo .gt_col_heading {
+  color: #4C4C4D;
+  background-color: #EFE3C6;
+  font-size: 100%;
+  font-weight: normal;
+  text-transform: inherit;
+  border-left-style: none;
+  border-left-width: 1px;
+  border-left-color: #D3D3D3;
+  border-right-style: none;
+  border-right-width: 1px;
+  border-right-color: #D3D3D3;
+  vertical-align: bottom;
+  padding-top: 5px;
+  padding-bottom: 6px;
+  padding-left: 5px;
+  padding-right: 5px;
+  overflow-x: hidden;
+}
+
+#womiqosubo .gt_column_spanner_outer {
+  color: #4C4C4D;
+  background-color: #EFE3C6;
+  font-size: 100%;
+  font-weight: normal;
+  text-transform: inherit;
+  padding-top: 0;
+  padding-bottom: 0;
+  padding-left: 4px;
+  padding-right: 4px;
+}
+
+#womiqosubo .gt_column_spanner_outer:first-child {
+  padding-left: 0;
+}
+
+#womiqosubo .gt_column_spanner_outer:last-child {
+  padding-right: 0;
+}
+
+#womiqosubo .gt_column_spanner {
+  border-bottom-style: solid;
+  border-bottom-width: 3px;
+  border-bottom-color: #4C4C4D;
+  vertical-align: bottom;
+  padding-top: 5px;
+  padding-bottom: 5px;
+  overflow-x: hidden;
+  display: inline-block;
+  width: 100%;
+}
+
+#womiqosubo .gt_spanner_row {
+  border-bottom-style: hidden;
+}
+
+#womiqosubo .gt_group_heading {
+  padding-top: 8px;
+  padding-bottom: 8px;
+  padding-left: 5px;
+  padding-right: 5px;
+  color: #4C4C4D;
+  background-color: #EFE3C6;
+  font-size: 100%;
+  font-weight: initial;
+  text-transform: inherit;
+  border-top-style: solid;
+  border-top-width: 2px;
+  border-top-color: #D3D3D3;
+  border-bottom-style: solid;
+  border-bottom-width: 2px;
+  border-bottom-color: #D3D3D3;
+  border-left-style: none;
+  border-left-width: 1px;
+  border-left-color: #D3D3D3;
+  border-right-style: none;
+  border-right-width: 1px;
+  border-right-color: #D3D3D3;
+  vertical-align: middle;
+  text-align: left;
+}
+
+#womiqosubo .gt_empty_group_heading {
+  padding: 0.5px;
+  color: #4C4C4D;
+  background-color: #EFE3C6;
+  font-size: 100%;
+  font-weight: initial;
+  border-top-style: solid;
+  border-top-width: 2px;
+  border-top-color: #D3D3D3;
+  border-bottom-style: solid;
+  border-bottom-width: 2px;
+  border-bottom-color: #D3D3D3;
+  vertical-align: middle;
+}
+
+#womiqosubo .gt_from_md > :first-child {
+  margin-top: 0;
+}
+
+#womiqosubo .gt_from_md > :last-child {
+  margin-bottom: 0;
+}
+
+#womiqosubo .gt_row {
+  padding-top: 8px;
+  padding-bottom: 8px;
+  padding-left: 5px;
+  padding-right: 5px;
+  margin: 10px;
+  border-top-style: solid;
+  border-top-width: 1px;
+  border-top-color: #4C4C4D;
+  border-left-style: none;
+  border-left-width: 1px;
+  border-left-color: #D3D3D3;
+  border-right-style: none;
+  border-right-width: 1px;
+  border-right-color: #D3D3D3;
+  vertical-align: middle;
+  overflow-x: hidden;
+}
+
+#womiqosubo .gt_stub {
+  color: #4C4C4D;
+  background-color: #EFE3C6;
+  font-size: 100%;
+  font-weight: initial;
+  text-transform: inherit;
+  border-right-style: solid;
+  border-right-width: 2px;
+  border-right-color: #D3D3D3;
+  padding-left: 5px;
+  padding-right: 5px;
+}
+
+#womiqosubo .gt_stub_row_group {
+  color: #4C4C4D;
+  background-color: #EFE3C6;
+  font-size: 100%;
+  font-weight: initial;
+  text-transform: inherit;
+  border-right-style: solid;
+  border-right-width: 2px;
+  border-right-color: #D3D3D3;
+  padding-left: 5px;
+  padding-right: 5px;
+  vertical-align: top;
+}
+
+#womiqosubo .gt_row_group_first td {
+  border-top-width: 2px;
+}
+
+#womiqosubo .gt_row_group_first th {
+  border-top-width: 2px;
+}
+
+#womiqosubo .gt_summary_row {
+  color: #4C4C4D;
+  background-color: #EFE3C6;
+  text-transform: inherit;
+  padding-top: 8px;
+  padding-bottom: 8px;
+  padding-left: 5px;
+  padding-right: 5px;
+}
+
+#womiqosubo .gt_first_summary_row {
+  border-top-style: solid;
+  border-top-color: #D3D3D3;
+}
+
+#womiqosubo .gt_first_summary_row.thick {
+  border-top-width: 2px;
+}
+
+#womiqosubo .gt_last_summary_row {
+  padding-top: 8px;
+  padding-bottom: 8px;
+  padding-left: 5px;
+  padding-right: 5px;
+  border-bottom-style: solid;
+  border-bottom-width: 2px;
+  border-bottom-color: #D3D3D3;
+}
+
+#womiqosubo .gt_grand_summary_row {
+  color: #4C4C4D;
+  background-color: #EFE3C6;
+  text-transform: inherit;
+  padding-top: 8px;
+  padding-bottom: 8px;
+  padding-left: 5px;
+  padding-right: 5px;
+}
+
+#womiqosubo .gt_first_grand_summary_row {
+  padding-top: 8px;
+  padding-bottom: 8px;
+  padding-left: 5px;
+  padding-right: 5px;
+  border-top-style: double;
+  border-top-width: 6px;
+  border-top-color: #D3D3D3;
+}
+
+#womiqosubo .gt_last_grand_summary_row_top {
+  padding-top: 8px;
+  padding-bottom: 8px;
+  padding-left: 5px;
+  padding-right: 5px;
+  border-bottom-style: double;
+  border-bottom-width: 6px;
+  border-bottom-color: #D3D3D3;
+}
+
+#womiqosubo .gt_striped {
+  background-color: rgba(128, 128, 128, 0.05);
+}
+
+#womiqosubo .gt_table_body {
+  border-top-style: solid;
+  border-top-width: 2px;
+  border-top-color: #050707;
+  border-bottom-style: solid;
+  border-bottom-width: 2px;
+  border-bottom-color: #050707;
+}
+
+#womiqosubo .gt_footnotes {
+  color: #4C4C4D;
+  background-color: #EFE3C6;
+  border-bottom-style: none;
+  border-bottom-width: 2px;
+  border-bottom-color: #D3D3D3;
+  border-left-style: none;
+  border-left-width: 2px;
+  border-left-color: #D3D3D3;
+  border-right-style: none;
+  border-right-width: 2px;
+  border-right-color: #D3D3D3;
+}
+
+#womiqosubo .gt_footnote {
+  margin: 0px;
+  font-size: 90%;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  padding-left: 5px;
+  padding-right: 5px;
+}
+
+#womiqosubo .gt_sourcenotes {
+  color: #4C4C4D;
+  background-color: #EFE3C6;
+  border-bottom-style: none;
+  border-bottom-width: 2px;
+  border-bottom-color: #D3D3D3;
+  border-left-style: none;
+  border-left-width: 2px;
+  border-left-color: #D3D3D3;
+  border-right-style: none;
+  border-right-width: 2px;
+  border-right-color: #D3D3D3;
+}
+
+#womiqosubo .gt_sourcenote {
+  font-size: 90%;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  padding-left: 5px;
+  padding-right: 5px;
+}
+
+#womiqosubo .gt_left {
+  text-align: left;
+}
+
+#womiqosubo .gt_center {
+  text-align: center;
+}
+
+#womiqosubo .gt_right {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+#womiqosubo .gt_font_normal {
+  font-weight: normal;
+}
+
+#womiqosubo .gt_font_bold {
+  font-weight: bold;
+}
+
+#womiqosubo .gt_font_italic {
+  font-style: italic;
+}
+
+#womiqosubo .gt_super {
+  font-size: 65%;
+}
+
+#womiqosubo .gt_footnote_marks {
+  font-size: 75%;
+  vertical-align: 0.4em;
+  position: initial;
+}
+
+#womiqosubo .gt_asterisk {
+  font-size: 100%;
+  vertical-align: 0;
+}
+
+#womiqosubo .gt_indent_1 {
+  text-indent: 5px;
+}
+
+#womiqosubo .gt_indent_2 {
+  text-indent: 10px;
+}
+
+#womiqosubo .gt_indent_3 {
+  text-indent: 15px;
+}
+
+#womiqosubo .gt_indent_4 {
+  text-indent: 20px;
+}
+
+#womiqosubo .gt_indent_5 {
+  text-indent: 25px;
+}
+
+#womiqosubo .katex-display {
+  display: inline-flex !important;
+  margin-bottom: 0.75em !important;
+}
+
+#womiqosubo div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+  height: 0px !important;
+}
+</style>
+<table class="gt_table" data-quarto-disable-processing="false" data-quarto-bootstrap="false">
+  <thead>
+    <tr class="gt_heading">
+      <td colspan="6" class="gt_heading gt_title gt_font_normal gt_bottom_border" style><span class='gt_from_md'><strong>2024 Top WNBA Mebounders</strong></span></td>
+    </tr>
+    
+    <tr class="gt_col_headings">
+      <th class="gt_col_heading gt_columns_bottom_border gt_center" rowspan="1" colspan="1" scope="col" id="player">Player</th>
+      <th class="gt_col_heading gt_columns_bottom_border gt_center" rowspan="1" colspan="1" scope="col" id="oreb">OREB</th>
+      <th class="gt_col_heading gt_columns_bottom_border gt_center" rowspan="1" colspan="1" scope="col" id="mereb">MEREB</th>
+      <th class="gt_col_heading gt_columns_bottom_border gt_center" rowspan="1" colspan="1" scope="col" id="mereb_rank">Rank</th>
+      <th class="gt_col_heading gt_columns_bottom_border gt_center" rowspan="1" colspan="1" scope="col" id="pts_mereb">PTS Off
+MEREB</th>
+      <th class="gt_col_heading gt_columns_bottom_border gt_center" rowspan="1" colspan="1" scope="col" id="pts_mereb_rank">Rank</th>
+    </tr>
+  </thead>
+  <tbody class="gt_table_body">
+    <tr><td headers="player" class="gt_row gt_center">Angel Reese</td>
+<td headers="oreb" class="gt_row gt_center">163</td>
+<td headers="mereb" class="gt_row gt_center">91</td>
+<td headers="mereb_rank" class="gt_row gt_center">1</td>
+<td headers="pts_mereb" class="gt_row gt_center">84</td>
+<td headers="pts_mereb_rank" class="gt_row gt_center">2</td></tr>
+    <tr><td headers="player" class="gt_row gt_center">Teaira McCowan</td>
+<td headers="oreb" class="gt_row gt_center">107</td>
+<td headers="mereb" class="gt_row gt_center">69</td>
+<td headers="mereb_rank" class="gt_row gt_center">2</td>
+<td headers="pts_mereb" class="gt_row gt_center">90</td>
+<td headers="pts_mereb_rank" class="gt_row gt_center">1</td></tr>
+    <tr><td headers="player" class="gt_row gt_center">Aliyah Boston</td>
+<td headers="oreb" class="gt_row gt_center">116</td>
+<td headers="mereb" class="gt_row gt_center">66</td>
+<td headers="mereb_rank" class="gt_row gt_center">3</td>
+<td headers="pts_mereb" class="gt_row gt_center">82</td>
+<td headers="pts_mereb_rank" class="gt_row gt_center">3</td></tr>
+    <tr><td headers="player" class="gt_row gt_center">Tina Charles</td>
+<td headers="oreb" class="gt_row gt_center">94</td>
+<td headers="mereb" class="gt_row gt_center">65</td>
+<td headers="mereb_rank" class="gt_row gt_center">4</td>
+<td headers="pts_mereb" class="gt_row gt_center">76</td>
+<td headers="pts_mereb_rank" class="gt_row gt_center">4</td></tr>
+    <tr><td headers="player" class="gt_row gt_center">Brionna Jones</td>
+<td headers="oreb" class="gt_row gt_center">92</td>
+<td headers="mereb" class="gt_row gt_center">53</td>
+<td headers="mereb_rank" class="gt_row gt_center">5</td>
+<td headers="pts_mereb" class="gt_row gt_center">72</td>
+<td headers="pts_mereb_rank" class="gt_row gt_center">5</td></tr>
+    <tr><td headers="player" class="gt_row gt_center">Nnemkadi Ogwumike</td>
+<td headers="oreb" class="gt_row gt_center">67</td>
+<td headers="mereb" class="gt_row gt_center">45</td>
+<td headers="mereb_rank" class="gt_row gt_center">6</td>
+<td headers="pts_mereb" class="gt_row gt_center">52</td>
+<td headers="pts_mereb_rank" class="gt_row gt_center">7</td></tr>
+    <tr><td headers="player" class="gt_row gt_center">Napheesa Collier</td>
+<td headers="oreb" class="gt_row gt_center">97</td>
+<td headers="mereb" class="gt_row gt_center">44</td>
+<td headers="mereb_rank" class="gt_row gt_center">7</td>
+<td headers="pts_mereb" class="gt_row gt_center">53</td>
+<td headers="pts_mereb_rank" class="gt_row gt_center">6</td></tr>
+    <tr><td headers="player" class="gt_row gt_center">Jonquel Jones</td>
+<td headers="oreb" class="gt_row gt_center">94</td>
+<td headers="mereb" class="gt_row gt_center">44</td>
+<td headers="mereb_rank" class="gt_row gt_center">7</td>
+<td headers="pts_mereb" class="gt_row gt_center">50</td>
+<td headers="pts_mereb_rank" class="gt_row gt_center">9</td></tr>
+    <tr><td headers="player" class="gt_row gt_center">A'ja Wilson</td>
+<td headers="oreb" class="gt_row gt_center">76</td>
+<td headers="mereb" class="gt_row gt_center">43</td>
+<td headers="mereb_rank" class="gt_row gt_center">9</td>
+<td headers="pts_mereb" class="gt_row gt_center">52</td>
+<td headers="pts_mereb_rank" class="gt_row gt_center">7</td></tr>
+    <tr><td headers="player" class="gt_row gt_center">Kamilla Cardoso</td>
+<td headers="oreb" class="gt_row gt_center">81</td>
+<td headers="mereb" class="gt_row gt_center">42</td>
+<td headers="mereb_rank" class="gt_row gt_center">10</td>
+<td headers="pts_mereb" class="gt_row gt_center">48</td>
+<td headers="pts_mereb_rank" class="gt_row gt_center">10</td></tr>
+  </tbody>
+  
+  <tfoot class="gt_footnotes">
+    <tr>
+      <td class="gt_footnote" colspan="6"> Data from 2002 to All Star Break 2025</td>
+    </tr>
+    <tr>
+      <td class="gt_footnote" colspan="6"> Data From WNBA API via wehoop ~ Data Viz by Billy Fryer</td>
+    </tr>
+  </tfoot>
+</table>
+</div>
+<p>As previously mentioned, Angel led the league by a wide margin for most total mebounds in 2024. This is likely strongly connected to the fact that Reese was also the most blocked player in the WNBA. According to WNBA Stats, 76 of Reese’s shots during the 2024 season were blocked. Reese is back to the basket post player, playing well below the rim even compared to other WNBA centers and stands at 6’3”. When playing against giants like Jonquel Jones and Brittney Griner (standing at 6’6” and 6’9” respectively), Reese gives up a huge height advantage with no way to overcome it due to her style of play. While WNBA Rim FG% is lower than NBA Rim FG% for a variety of reasons, the below the rim style of play of Angel Reese lowers her Rim FG% even further leading to even more mebound opportunities on which she capitalizes.</p>
+<p>Worth mentioning, despite the wide lead in total mebounds acquired, Reese ranked 2nd in the league for points off of mebounds trailing Dallas Wings’ center Teaira McCowan. Reese only scored 2 points more than Aliyah Boston who is ranked 3rd in the category. This implies that Angel isn’t getting as much of a boost in scoring from the mebounds as previously thought, again due to her below the rim style of play.</p>
+<div id="lcbiiyztag" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#lcbiiyztag table {
+  font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#lcbiiyztag thead, #lcbiiyztag tbody, #lcbiiyztag tfoot, #lcbiiyztag tr, #lcbiiyztag td, #lcbiiyztag th {
+  border-style: none;
+}
+
+#lcbiiyztag p {
+  margin: 0;
+  padding: 0;
+}
+
+#lcbiiyztag .gt_table {
+  display: table;
+  border-collapse: collapse;
+  line-height: normal;
+  margin-left: auto;
+  margin-right: auto;
+  color: #4C4C4D;
+  font-size: 16px;
+  font-weight: normal;
+  font-style: normal;
+  background-color: #EFE3C6;
+  width: auto;
+  border-top-style: solid;
+  border-top-width: 2px;
+  border-top-color: #F57B20;
+  border-right-style: none;
+  border-right-width: 2px;
+  border-right-color: #D3D3D3;
+  border-bottom-style: solid;
+  border-bottom-width: 2px;
+  border-bottom-color: #F57B20;
+  border-left-style: none;
+  border-left-width: 2px;
+  border-left-color: #D3D3D3;
+}
+
+#lcbiiyztag .gt_caption {
+  padding-top: 4px;
+  padding-bottom: 4px;
+}
+
+#lcbiiyztag .gt_title {
+  color: #4C4C4D;
+  font-size: 125%;
+  font-weight: bold;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  padding-left: 5px;
+  padding-right: 5px;
+  border-bottom-color: #EFE3C6;
+  border-bottom-width: 0;
+}
+
+#lcbiiyztag .gt_subtitle {
+  color: #4C4C4D;
+  font-size: 12px;
+  font-weight: initial;
+  padding-top: 3px;
+  padding-bottom: 5px;
+  padding-left: 5px;
+  padding-right: 5px;
+  border-top-color: #EFE3C6;
+  border-top-width: 0;
+}
+
+#lcbiiyztag .gt_heading {
+  background-color: #EFE3C6;
+  text-align: center;
+  border-bottom-color: #EFE3C6;
+  border-left-style: none;
+  border-left-width: 1px;
+  border-left-color: #D3D3D3;
+  border-right-style: none;
+  border-right-width: 1px;
+  border-right-color: #D3D3D3;
+}
+
+#lcbiiyztag .gt_bottom_border {
+  border-bottom-style: solid;
+  border-bottom-width: 2px;
+  border-bottom-color: #D3D3D3;
+}
+
+#lcbiiyztag .gt_col_headings {
+  border-top-style: solid;
+  border-top-width: 3px;
+  border-top-color: #4C4C4D;
+  border-bottom-style: solid;
+  border-bottom-width: 3px;
+  border-bottom-color: #4C4C4D;
+  border-left-style: none;
+  border-left-width: 1px;
+  border-left-color: #D3D3D3;
+  border-right-style: none;
+  border-right-width: 1px;
+  border-right-color: #D3D3D3;
+}
+
+#lcbiiyztag .gt_col_heading {
+  color: #4C4C4D;
+  background-color: #EFE3C6;
+  font-size: 100%;
+  font-weight: normal;
+  text-transform: inherit;
+  border-left-style: none;
+  border-left-width: 1px;
+  border-left-color: #D3D3D3;
+  border-right-style: none;
+  border-right-width: 1px;
+  border-right-color: #D3D3D3;
+  vertical-align: bottom;
+  padding-top: 5px;
+  padding-bottom: 6px;
+  padding-left: 5px;
+  padding-right: 5px;
+  overflow-x: hidden;
+}
+
+#lcbiiyztag .gt_column_spanner_outer {
+  color: #4C4C4D;
+  background-color: #EFE3C6;
+  font-size: 100%;
+  font-weight: normal;
+  text-transform: inherit;
+  padding-top: 0;
+  padding-bottom: 0;
+  padding-left: 4px;
+  padding-right: 4px;
+}
+
+#lcbiiyztag .gt_column_spanner_outer:first-child {
+  padding-left: 0;
+}
+
+#lcbiiyztag .gt_column_spanner_outer:last-child {
+  padding-right: 0;
+}
+
+#lcbiiyztag .gt_column_spanner {
+  border-bottom-style: solid;
+  border-bottom-width: 3px;
+  border-bottom-color: #4C4C4D;
+  vertical-align: bottom;
+  padding-top: 5px;
+  padding-bottom: 5px;
+  overflow-x: hidden;
+  display: inline-block;
+  width: 100%;
+}
+
+#lcbiiyztag .gt_spanner_row {
+  border-bottom-style: hidden;
+}
+
+#lcbiiyztag .gt_group_heading {
+  padding-top: 8px;
+  padding-bottom: 8px;
+  padding-left: 5px;
+  padding-right: 5px;
+  color: #4C4C4D;
+  background-color: #EFE3C6;
+  font-size: 100%;
+  font-weight: initial;
+  text-transform: inherit;
+  border-top-style: solid;
+  border-top-width: 2px;
+  border-top-color: #D3D3D3;
+  border-bottom-style: solid;
+  border-bottom-width: 2px;
+  border-bottom-color: #D3D3D3;
+  border-left-style: none;
+  border-left-width: 1px;
+  border-left-color: #D3D3D3;
+  border-right-style: none;
+  border-right-width: 1px;
+  border-right-color: #D3D3D3;
+  vertical-align: middle;
+  text-align: left;
+}
+
+#lcbiiyztag .gt_empty_group_heading {
+  padding: 0.5px;
+  color: #4C4C4D;
+  background-color: #EFE3C6;
+  font-size: 100%;
+  font-weight: initial;
+  border-top-style: solid;
+  border-top-width: 2px;
+  border-top-color: #D3D3D3;
+  border-bottom-style: solid;
+  border-bottom-width: 2px;
+  border-bottom-color: #D3D3D3;
+  vertical-align: middle;
+}
+
+#lcbiiyztag .gt_from_md > :first-child {
+  margin-top: 0;
+}
+
+#lcbiiyztag .gt_from_md > :last-child {
+  margin-bottom: 0;
+}
+
+#lcbiiyztag .gt_row {
+  padding-top: 8px;
+  padding-bottom: 8px;
+  padding-left: 5px;
+  padding-right: 5px;
+  margin: 10px;
+  border-top-style: solid;
+  border-top-width: 1px;
+  border-top-color: #4C4C4D;
+  border-left-style: none;
+  border-left-width: 1px;
+  border-left-color: #D3D3D3;
+  border-right-style: none;
+  border-right-width: 1px;
+  border-right-color: #D3D3D3;
+  vertical-align: middle;
+  overflow-x: hidden;
+}
+
+#lcbiiyztag .gt_stub {
+  color: #4C4C4D;
+  background-color: #EFE3C6;
+  font-size: 100%;
+  font-weight: initial;
+  text-transform: inherit;
+  border-right-style: solid;
+  border-right-width: 2px;
+  border-right-color: #D3D3D3;
+  padding-left: 5px;
+  padding-right: 5px;
+}
+
+#lcbiiyztag .gt_stub_row_group {
+  color: #4C4C4D;
+  background-color: #EFE3C6;
+  font-size: 100%;
+  font-weight: initial;
+  text-transform: inherit;
+  border-right-style: solid;
+  border-right-width: 2px;
+  border-right-color: #D3D3D3;
+  padding-left: 5px;
+  padding-right: 5px;
+  vertical-align: top;
+}
+
+#lcbiiyztag .gt_row_group_first td {
+  border-top-width: 2px;
+}
+
+#lcbiiyztag .gt_row_group_first th {
+  border-top-width: 2px;
+}
+
+#lcbiiyztag .gt_summary_row {
+  color: #4C4C4D;
+  background-color: #EFE3C6;
+  text-transform: inherit;
+  padding-top: 8px;
+  padding-bottom: 8px;
+  padding-left: 5px;
+  padding-right: 5px;
+}
+
+#lcbiiyztag .gt_first_summary_row {
+  border-top-style: solid;
+  border-top-color: #D3D3D3;
+}
+
+#lcbiiyztag .gt_first_summary_row.thick {
+  border-top-width: 2px;
+}
+
+#lcbiiyztag .gt_last_summary_row {
+  padding-top: 8px;
+  padding-bottom: 8px;
+  padding-left: 5px;
+  padding-right: 5px;
+  border-bottom-style: solid;
+  border-bottom-width: 2px;
+  border-bottom-color: #D3D3D3;
+}
+
+#lcbiiyztag .gt_grand_summary_row {
+  color: #4C4C4D;
+  background-color: #EFE3C6;
+  text-transform: inherit;
+  padding-top: 8px;
+  padding-bottom: 8px;
+  padding-left: 5px;
+  padding-right: 5px;
+}
+
+#lcbiiyztag .gt_first_grand_summary_row {
+  padding-top: 8px;
+  padding-bottom: 8px;
+  padding-left: 5px;
+  padding-right: 5px;
+  border-top-style: double;
+  border-top-width: 6px;
+  border-top-color: #D3D3D3;
+}
+
+#lcbiiyztag .gt_last_grand_summary_row_top {
+  padding-top: 8px;
+  padding-bottom: 8px;
+  padding-left: 5px;
+  padding-right: 5px;
+  border-bottom-style: double;
+  border-bottom-width: 6px;
+  border-bottom-color: #D3D3D3;
+}
+
+#lcbiiyztag .gt_striped {
+  background-color: rgba(128, 128, 128, 0.05);
+}
+
+#lcbiiyztag .gt_table_body {
+  border-top-style: solid;
+  border-top-width: 2px;
+  border-top-color: #050707;
+  border-bottom-style: solid;
+  border-bottom-width: 2px;
+  border-bottom-color: #050707;
+}
+
+#lcbiiyztag .gt_footnotes {
+  color: #4C4C4D;
+  background-color: #EFE3C6;
+  border-bottom-style: none;
+  border-bottom-width: 2px;
+  border-bottom-color: #D3D3D3;
+  border-left-style: none;
+  border-left-width: 2px;
+  border-left-color: #D3D3D3;
+  border-right-style: none;
+  border-right-width: 2px;
+  border-right-color: #D3D3D3;
+}
+
+#lcbiiyztag .gt_footnote {
+  margin: 0px;
+  font-size: 90%;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  padding-left: 5px;
+  padding-right: 5px;
+}
+
+#lcbiiyztag .gt_sourcenotes {
+  color: #4C4C4D;
+  background-color: #EFE3C6;
+  border-bottom-style: none;
+  border-bottom-width: 2px;
+  border-bottom-color: #D3D3D3;
+  border-left-style: none;
+  border-left-width: 2px;
+  border-left-color: #D3D3D3;
+  border-right-style: none;
+  border-right-width: 2px;
+  border-right-color: #D3D3D3;
+}
+
+#lcbiiyztag .gt_sourcenote {
+  font-size: 90%;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  padding-left: 5px;
+  padding-right: 5px;
+}
+
+#lcbiiyztag .gt_left {
+  text-align: left;
+}
+
+#lcbiiyztag .gt_center {
+  text-align: center;
+}
+
+#lcbiiyztag .gt_right {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+#lcbiiyztag .gt_font_normal {
+  font-weight: normal;
+}
+
+#lcbiiyztag .gt_font_bold {
+  font-weight: bold;
+}
+
+#lcbiiyztag .gt_font_italic {
+  font-style: italic;
+}
+
+#lcbiiyztag .gt_super {
+  font-size: 65%;
+}
+
+#lcbiiyztag .gt_footnote_marks {
+  font-size: 75%;
+  vertical-align: 0.4em;
+  position: initial;
+}
+
+#lcbiiyztag .gt_asterisk {
+  font-size: 100%;
+  vertical-align: 0;
+}
+
+#lcbiiyztag .gt_indent_1 {
+  text-indent: 5px;
+}
+
+#lcbiiyztag .gt_indent_2 {
+  text-indent: 10px;
+}
+
+#lcbiiyztag .gt_indent_3 {
+  text-indent: 15px;
+}
+
+#lcbiiyztag .gt_indent_4 {
+  text-indent: 20px;
+}
+
+#lcbiiyztag .gt_indent_5 {
+  text-indent: 25px;
+}
+
+#lcbiiyztag .katex-display {
+  display: inline-flex !important;
+  margin-bottom: 0.75em !important;
+}
+
+#lcbiiyztag div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+  height: 0px !important;
+}
+</style>
+<table class="gt_table" data-quarto-disable-processing="false" data-quarto-bootstrap="false">
+  <thead>
+    <tr class="gt_heading">
+      <td colspan="5" class="gt_heading gt_title gt_font_normal" style><span class='gt_from_md'><strong>Worst FG% on Shots After MEREB</strong></span></td>
+    </tr>
+    <tr class="gt_heading">
+      <td colspan="5" class="gt_heading gt_subtitle gt_font_normal gt_bottom_border" style><span class='gt_from_md'><strong>Minimum 20 MEREB</strong></span></td>
+    </tr>
+    <tr class="gt_col_headings gt_spanner_row">
+      <th class="gt_col_heading gt_columns_bottom_border gt_center" rowspan="2" colspan="1" scope="col" id="year">Year</th>
+      <th class="gt_col_heading gt_columns_bottom_border gt_center" rowspan="2" colspan="1" scope="col" id="player">Player</th>
+      <th class="gt_col_heading gt_columns_bottom_border gt_center" rowspan="2" colspan="1" scope="col" id="mereb">MEREB</th>
+      <th class="gt_center gt_columns_top_border gt_column_spanner_outer" rowspan="1" colspan="2" scope="colgroup" id="Off of MEREB">
+        <div class="gt_column_spanner">Off of MEREB</div>
+      </th>
+    </tr>
+    <tr class="gt_col_headings">
+      <th class="gt_col_heading gt_columns_bottom_border gt_center" rowspan="1" colspan="1" scope="col" id="pts_mereb">PTS</th>
+      <th class="gt_col_heading gt_columns_bottom_border gt_center" rowspan="1" colspan="1" scope="col" id="fg_pct_mereb">FG%</th>
+    </tr>
+  </thead>
+  <tbody class="gt_table_body">
+    <tr><td headers="year" class="gt_row gt_center">2014</td>
+<td headers="player" class="gt_row gt_center">Angel Mccoughtry</td>
+<td headers="mereb" class="gt_row gt_center">25</td>
+<td headers="pts_mereb" class="gt_row gt_center">10</td>
+<td headers="fg_pct_mereb" class="gt_row gt_center">20.0%</td></tr>
+    <tr><td headers="year" class="gt_row gt_center">2003</td>
+<td headers="player" class="gt_row gt_center">Plenette Pierson</td>
+<td headers="mereb" class="gt_row gt_center">22</td>
+<td headers="pts_mereb" class="gt_row gt_center">10</td>
+<td headers="fg_pct_mereb" class="gt_row gt_center">22.7%</td></tr>
+    <tr><td headers="year" class="gt_row gt_center">2008</td>
+<td headers="player" class="gt_row gt_center">Tamera Young</td>
+<td headers="mereb" class="gt_row gt_center">22</td>
+<td headers="pts_mereb" class="gt_row gt_center">10</td>
+<td headers="fg_pct_mereb" class="gt_row gt_center">22.7%</td></tr>
+    <tr><td headers="year" class="gt_row gt_center">2010</td>
+<td headers="player" class="gt_row gt_center">Tiffany Jackson</td>
+<td headers="mereb" class="gt_row gt_center">20</td>
+<td headers="pts_mereb" class="gt_row gt_center">10</td>
+<td headers="fg_pct_mereb" class="gt_row gt_center">25.0%</td></tr>
+    <tr><td headers="year" class="gt_row gt_center">2013</td>
+<td headers="player" class="gt_row gt_center">Glory Johnson</td>
+<td headers="mereb" class="gt_row gt_center">39</td>
+<td headers="pts_mereb" class="gt_row gt_center">20</td>
+<td headers="fg_pct_mereb" class="gt_row gt_center">25.6%</td></tr>
+    <tr><td headers="year" class="gt_row gt_center">2006</td>
+<td headers="player" class="gt_row gt_center">Vickie Johnson</td>
+<td headers="mereb" class="gt_row gt_center">30</td>
+<td headers="pts_mereb" class="gt_row gt_center">16</td>
+<td headers="fg_pct_mereb" class="gt_row gt_center">26.7%</td></tr>
+    <tr><td headers="year" class="gt_row gt_center">2006</td>
+<td headers="player" class="gt_row gt_center">Tangela Smith</td>
+<td headers="mereb" class="gt_row gt_center">27</td>
+<td headers="pts_mereb" class="gt_row gt_center">16</td>
+<td headers="fg_pct_mereb" class="gt_row gt_center">29.6%</td></tr>
+    <tr><td headers="year" class="gt_row gt_center">2016</td>
+<td headers="player" class="gt_row gt_center">Erika Desouza</td>
+<td headers="mereb" class="gt_row gt_center">30</td>
+<td headers="pts_mereb" class="gt_row gt_center">18</td>
+<td headers="fg_pct_mereb" class="gt_row gt_center">30.0%</td></tr>
+    <tr><td headers="year" class="gt_row gt_center">2021</td>
+<td headers="player" class="gt_row gt_center">Ezi Magbegor</td>
+<td headers="mereb" class="gt_row gt_center">20</td>
+<td headers="pts_mereb" class="gt_row gt_center">12</td>
+<td headers="fg_pct_mereb" class="gt_row gt_center">30.0%</td></tr>
+    <tr><td headers="year" class="gt_row gt_center">2007</td>
+<td headers="player" class="gt_row gt_center">Camille Little</td>
+<td headers="mereb" class="gt_row gt_center">23</td>
+<td headers="pts_mereb" class="gt_row gt_center">14</td>
+<td headers="fg_pct_mereb" class="gt_row gt_center">30.4%</td></tr>
+  </tbody>
+  
+  <tfoot class="gt_footnotes">
+    <tr>
+      <td class="gt_footnote" colspan="5"> Data from 2002 to All Star Break 2025</td>
+    </tr>
+    <tr>
+      <td class="gt_footnote" colspan="5"> Data From WNBA API via wehoop ~ Data Viz by Billy Fryer</td>
+    </tr>
+  </tfoot>
+</table>
+</div>
+<p>This leads to another point of criticism for Reese: her FG% on shots after mebounds. Despite out mebounding than opponents, Angel’s scoring efficiency after mebounds has been pretty poor. Luckily for her, this is not historically poor as she does not crack the bottom top worst field goal percentages on shots after MEREB. That distinction belongs to Glory Johnson during her 2013 All-Star Campaign with the Tulsa Shock. That All-Star appearance was the first of 2 in her career. Perhaps more surprising is the number of current or future Hall of Famers that appear on this list including Tamika Catchings, Maya Moore, and Alyssa Thomas among others. Angel Reese’s FG% after a MEREB in 2024 was 46% which ranked 29th worst all time. She’s even improved on this number in 2025 shooting over 51% after a MEREB as of the All-Star Break.</p>
+<p><img src="{{< blogdown/postref >}}index_files/figure-html/angel-reese-shot-locations-1.png" width="672" /></p>
+<p>Perhaps more interesting is Reese’s splits for where she makes shots after a mebound. As expected, all her shot attempts after a mebound come right around the rim. However, there is a huge difference in how she finishes on the left side of the rim when compared to the right side. Reese is left-handed, but this split is rather extreme. For her game to improve she needs to be able to finish better with both hands. In conclusion, Angel Reese is an elite mebounder, however she has not established herself as the best mebounder of all time yet. Ultimately, her finishing after acquiring mebounds needs to improve before we should consider her mebounds as “stat padding”.</p>
+<p><em>Stats sourced from Basketball Reference unless otherwise stated.</em></p>
+</div>
