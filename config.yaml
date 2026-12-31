@@ -41,22 +41,21 @@ params:
     - blog
     - project
     - visualizations
-    - wbb
     - contact
   navallcaps: yes
   orgLocal: Anywhere
   orgName: RStudio
-  sharing_image: /img/Reynolds.jpg
+  sharing_image: /img/Loves.jpg
   social:
     - icon: github
       icon_pack: fab
-      url: https://github.com/billyfryer/
+      url: https://github.com/wwfryer/
     - icon: twitter
       icon_pack: fab
-      url: https://twitter.com/BillyFryer42
+      url: https://twitter.com/wwfryer
     - icon: linkedin-in
       icon_pack: fab
-      url: https://www.linkedin.com/in/billy-fryer/
+      url: https://www.linkedin.com/in/wwfryer/
   socialInFooter: yes
   socialInHeader: no
   textFontFamily: sans-serif
@@ -91,14 +90,10 @@ menu:
       title: Visualizations Portfolio
       url: /visualizations/
       weight: 3
-    - name: Women's Basketball
-      title: Women's Basketball Analysis
-      url: /wbb/
-      weight: 4
     - name: Contact
       title: Contact Form
       url: /contact/
-      weight: 5
+      weight: 4
 privacy:
   disqus:
     disable: no
